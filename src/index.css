@@ -1,0 +1,95 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Stellar Dark Theme - Deep Space Blues */
+    --background: 222 47% 6%;
+    --foreground: 210 100% 98%;
+
+    --card: 222 40% 10%;
+    --card-foreground: 210 100% 98%;
+
+    --popover: 222 40% 10%;
+    --popover-foreground: 210 100% 98%;
+
+    /* Cyan/Blue Primary - Stellar Glow */
+    --primary: 190 95% 55%;
+    --primary-foreground: 222 47% 11%;
+
+    /* Deep Blue Secondary */
+    --secondary: 220 40% 18%;
+    --secondary-foreground: 210 100% 98%;
+
+    --muted: 220 30% 15%;
+    --muted-foreground: 215 20% 65%;
+
+    /* Accent - Brighter Cyan */
+    --accent: 185 90% 60%;
+    --accent-foreground: 222 47% 11%;
+
+    --destructive: 0 70% 55%;
+    --destructive-foreground: 210 100% 98%;
+
+    --border: 220 30% 20%;
+    --input: 220 30% 18%;
+    --ring: 190 95% 55%;
+
+    --radius: 0.75rem;
+
+    /* Status Colors */
+    --status-pending: 45 93% 58%;
+    --status-active: 142 76% 45%;
+    --status-ended: 0 72% 51%;
+    --status-published: 185 90% 60%;
+
+    /* Gradients */
+    --gradient-cosmic: linear-gradient(135deg, hsl(222 47% 8%) 0%, hsl(220 40% 12%) 50%, hsl(222 47% 8%) 100%);
+    --gradient-primary: linear-gradient(135deg, hsl(190 95% 55%) 0%, hsl(200 95% 65%) 100%);
+    --gradient-card: linear-gradient(135deg, hsl(222 40% 10% / 0.6) 0%, hsl(220 40% 12% / 0.4) 100%);
+
+    /* Shadows & Glows */
+    --shadow-glow: 0 0 40px hsl(190 95% 55% / 0.3);
+    --shadow-card: 0 8px 32px hsl(222 47% 4% / 0.5);
+    --shadow-elevated: 0 20px 60px hsl(222 47% 4% / 0.7);
+
+    /* Transitions */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  }
+}
+
+@layer base {
+  @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Rajdhani:wght@300;400;500;600;700&display=swap');
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Rajdhani', sans-serif;
+    background: var(--gradient-cosmic);
+    background-attachment: fixed;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 700;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
